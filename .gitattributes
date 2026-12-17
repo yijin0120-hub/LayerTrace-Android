@@ -1,0 +1,10 @@
+* text=auto
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.jar binary
+*.3mf binary
+*.stl binary
+*.bin binary
+*.png binary
+*.gcode -text
+app/src/main/assets/*.gcode linguist-generated=true -diff

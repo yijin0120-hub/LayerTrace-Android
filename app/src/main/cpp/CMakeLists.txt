@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.22)
+project(layertrace LANGUAGES CXX)
+add_library(layertrace SHARED render.cpp deposition.cpp)
+target_compile_features(layertrace PRIVATE cxx_std_17)
+target_compile_options(layertrace PRIVATE -O3 -Wall -Wextra)
+target_link_libraries(layertrace PRIVATE jnigraphics)

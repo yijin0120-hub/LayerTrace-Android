@@ -1,0 +1,46 @@
+LayerTrace for Android
+Copyright 2026 YiJin (易劲)
+
+This distribution includes the Android port of the LayerTrace path
+rasterizer by YiJin. It uses Kotlin, AndroidX, Jetpack Compose, Kotlin
+coroutines, Google Gson and Google Filament. These projects retain their own notices.
+Gradle Wrapper is distributed under the Apache License, Version 2.0.
+
+The 3DBenchy toolpaths, simplified model in 3dbenchy-model.bin and
+packed mesh in 3dbenchy-surface.bin are based on the model by Daniel Norée for Creative
+Tools, dedicated to the public domain under CC0 1.0 Universal.
+https://www.3dbenchy.com/license/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+bearing.3mf adapts Bearing.3mf from Ghostkeeper/SlicerTestModels (CC0 1.0).
+LayerTrace adds component names and colors and repackages the model without its thumbnail.
+https://github.com/Ghostkeeper/SlicerTestModels/blob/e1bbc8eec047c2fb604b71f7e4793c3e0189fd6d/3mf/Bearing.3mf
+https://creativecommons.org/publicdomain/zero/1.0/
+
+All bundled toolpaths are for visualization only. Do not run them on a printer.
+
+Online catalog · Third-party content
+
+The five catalog previews (web_*.png) were rendered by LayerTrace from
+STL data published by NASA 3D Resources. The STL files are not bundled.
+The underlying models are not licensed by LayerTrace under Apache-2.0.
+Source files are pinned to NASA-3D-Resources revision
+11ebb4ee043715aefbba6aeec8a61746fad67fa7. The app links to each source
+and to NASA's usage guidelines. No affiliation or endorsement is implied.
+https://github.com/nasa/NASA-3D-Resources
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+Galileo
+https://science.nasa.gov/3d-resources/galileo-2/
+Asteroid 101955 Bennu
+https://science.nasa.gov/3d-resources/asteroid-101955-bennu/
+Landsat 9
+https://science.nasa.gov/3d-resources/landsat-9/
+Wrench
+https://science.nasa.gov/3d-resources/wrench-2/
+Curiosity Landing Site
+https://science.nasa.gov/3d-resources/curiosity-landing-site/
+
+在线目录使用层迹工坊根据 NASA 公开 STL 数据渲染的五张缩略图。
+安装包不含这五个 STL 原件。应用的 Apache-2.0 许可不授予第三方模型使用权。
+来源及使用指南见上方链接。列出来源不代表合作或官方背书。

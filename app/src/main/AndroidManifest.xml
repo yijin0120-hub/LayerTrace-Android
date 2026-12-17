@@ -1,0 +1,141 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application android:label="@string/app_name" android:icon="@drawable/app_icon"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+        android:localeConfig="@xml/locales_config" android:supportsRtl="true"
+        android:allowBackup="false" android:usesCleartextTraffic="false">
+        <service android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false" android:exported="false">
+            <meta-data android:name="autoStoreLocales" android:value="true" />
+        </service>
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|density">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:mimeType="text/x-gcode" />
+                <data android:mimeType="text/gcode" />
+                <data android:mimeType="application/x-gcode" />
+                <data android:mimeType="application/gcode" />
+                <data android:mimeType="model/gcode" />
+                <data android:mimeType="application/x-gco" />
+                <data android:mimeType="text/x-gco" />
+                <data android:mimeType="model/stl" />
+                <data android:mimeType="model/x.stl-binary" />
+                <data android:mimeType="model/x.stl-ascii" />
+                <data android:mimeType="application/sla" />
+                <data android:mimeType="application/x-stl" />
+                <data android:mimeType="application/stl" />
+                <data android:mimeType="application/x-sla" />
+                <data android:mimeType="application/vnd.ms-pki.stl" />
+                <data android:mimeType="model/3mf" />
+                <data android:mimeType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml" />
+                <data android:mimeType="application/vnd.ms-3mfdocument" />
+                <data android:mimeType="application/x-3mf" />
+                <data android:mimeType="application/3mf" />
+                <data android:mimeType="application/vnd.3mf" />
+                <data android:mimeType="application/octet-stream" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/x-gcode" />
+                <data android:mimeType="text/gcode" />
+                <data android:mimeType="application/x-gcode" />
+                <data android:mimeType="application/gcode" />
+                <data android:mimeType="model/gcode" />
+                <data android:mimeType="application/x-gco" />
+                <data android:mimeType="text/x-gco" />
+                <data android:mimeType="model/stl" />
+                <data android:mimeType="model/x.stl-binary" />
+                <data android:mimeType="model/x.stl-ascii" />
+                <data android:mimeType="application/sla" />
+                <data android:mimeType="application/x-stl" />
+                <data android:mimeType="application/stl" />
+                <data android:mimeType="application/x-sla" />
+                <data android:mimeType="application/vnd.ms-pki.stl" />
+                <data android:mimeType="model/3mf" />
+                <data android:mimeType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml" />
+                <data android:mimeType="application/vnd.ms-3mfdocument" />
+                <data android:mimeType="application/x-3mf" />
+                <data android:mimeType="application/3mf" />
+                <data android:mimeType="application/vnd.3mf" />
+                <data android:mimeType="application/octet-stream" />
+            </intent-filter>
+            <!-- Some file managers supply a file name but label it as text, ZIP or
+                 omit the type. Keep these matches separate from opaque document IDs.
+                 pathPattern is also required on Android 8–11, which ignore pathSuffix. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:host="*" />
+                <data android:mimeType="*/*" />
+                <data android:pathPattern=".*\\.gcode" />
+                <data tools:targetApi="31" android:pathSuffix=".gcode" />
+                <data android:pathPattern=".*\\.GCODE" />
+                <data tools:targetApi="31" android:pathSuffix=".GCODE" />
+                <data android:pathPattern=".*\\.Gcode" />
+                <data tools:targetApi="31" android:pathSuffix=".Gcode" />
+                <data android:pathPattern=".*\\.GCode" />
+                <data tools:targetApi="31" android:pathSuffix=".GCode" />
+                <data android:pathPattern=".*\\.gco" />
+                <data tools:targetApi="31" android:pathSuffix=".gco" />
+                <data android:pathPattern=".*\\.GCO" />
+                <data tools:targetApi="31" android:pathSuffix=".GCO" />
+                <data android:pathPattern=".*\\.stl" />
+                <data tools:targetApi="31" android:pathSuffix=".stl" />
+                <data android:pathPattern=".*\\.STL" />
+                <data tools:targetApi="31" android:pathSuffix=".STL" />
+                <data android:pathPattern=".*\\.Stl" />
+                <data tools:targetApi="31" android:pathSuffix=".Stl" />
+                <data android:pathPattern=".*\\.3mf" />
+                <data tools:targetApi="31" android:pathSuffix=".3mf" />
+                <data android:pathPattern=".*\\.3MF" />
+                <data tools:targetApi="31" android:pathSuffix=".3MF" />
+                <data android:pathPattern=".*\\.3Mf" />
+                <data tools:targetApi="31" android:pathSuffix=".3Mf" />
+                <data android:pathPattern=".*\\.3mF" />
+                <data tools:targetApi="31" android:pathSuffix=".3mF" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:host="*" />
+                <data android:pathPattern=".*\\.gcode" />
+                <data tools:targetApi="31" android:pathSuffix=".gcode" />
+                <data android:pathPattern=".*\\.GCODE" />
+                <data tools:targetApi="31" android:pathSuffix=".GCODE" />
+                <data android:pathPattern=".*\\.Gcode" />
+                <data tools:targetApi="31" android:pathSuffix=".Gcode" />
+                <data android:pathPattern=".*\\.GCode" />
+                <data tools:targetApi="31" android:pathSuffix=".GCode" />
+                <data android:pathPattern=".*\\.gco" />
+                <data tools:targetApi="31" android:pathSuffix=".gco" />
+                <data android:pathPattern=".*\\.GCO" />
+                <data tools:targetApi="31" android:pathSuffix=".GCO" />
+                <data android:pathPattern=".*\\.stl" />
+                <data tools:targetApi="31" android:pathSuffix=".stl" />
+                <data android:pathPattern=".*\\.STL" />
+                <data tools:targetApi="31" android:pathSuffix=".STL" />
+                <data android:pathPattern=".*\\.Stl" />
+                <data tools:targetApi="31" android:pathSuffix=".Stl" />
+                <data android:pathPattern=".*\\.3mf" />
+                <data tools:targetApi="31" android:pathSuffix=".3mf" />
+                <data android:pathPattern=".*\\.3MF" />
+                <data tools:targetApi="31" android:pathSuffix=".3MF" />
+                <data android:pathPattern=".*\\.3Mf" />
+                <data tools:targetApi="31" android:pathSuffix=".3Mf" />
+                <data android:pathPattern=".*\\.3mF" />
+                <data tools:targetApi="31" android:pathSuffix=".3mF" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
